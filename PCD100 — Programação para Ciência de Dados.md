@@ -1,12 +1,23 @@
-# PCD100 — Programação para Ciência de Dados
+# PCD100 — Programação para Ciência de Dados | PUC Minas
 
-**Carga horária:** 24 horas  
-**Instituição:** PUC Minas Virtual (Especialização em Inteligência Artificial e Aprendizado de Máquina)  
-**Docente:** Prof. Rodrigo Richard Gomes
+![Instituição](https://img.shields.io/badge/Institui%C3%A7%C3%A3o-PUC%20Minas-d93025?style=flat)
+![Carga Horária](https://img.shields.io/badge/Carga%20Hor%C3%A1ria-24h-007ec6?style=flat)
+![Área](https://img.shields.io/badge/%C3%81rea-Ci%C3%AAncia%20de%20Dados-4c1?style=flat)
+![Python](https://img.shields.io/badge/Python-Programa%C3%A7%C3%A3o-fe7d37?style=flat)
+![Especialização](https://img.shields.io/badge/Especializa%C3%A7%C3%A3o-IA%20e%20Aprendizado%20de%20M%C3%A1quina-007ec6?style=flat)
 
 ---
 
-## Ementa e Tópicos Estudados
+## 1. Informações Acadêmicas
+
+* **Curso:** Especialização em Inteligência Artificial e Aprendizado de Máquina (PUC Minas Virtual)
+* **Disciplina:** Programação para Ciência de Dados (`PCD100`)
+* **Carga horária:** 24 horas
+* **Docente:** Prof. Rodrigo Richard Gomes
+
+---
+
+## 2. Ementa e Tópicos Estudados
 
 ### Unidade 1 — Fundamentos de Python
 * **Sintaxe e Tipos Primitivos:** variáveis, tipagem dinâmica, strings e operadores aritméticos, relacionais e lógicos.
@@ -28,7 +39,7 @@
 
 ---
 
-## Práticas e Implementações Autorais
+## 3. Práticas e Implementações Autorais
 
 > Espaço destinado aos notebooks e scripts desenvolvidos por mim durante a disciplina para consolidação dos conceitos.
 
