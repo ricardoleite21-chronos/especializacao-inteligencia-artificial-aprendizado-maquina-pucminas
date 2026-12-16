@@ -22,5 +22,3 @@
 | HUM100 | Eletiva: Humanidades | 24 h |
 
 Fonte: [PUC Minas Virtual](https://www.pucminas.br/Pos-Graduacao/IEC/Cursos/Paginas/inteligencia-artificial-e-aprendizado-de-maquina-ead-com-aulas-gravadas.aspx?pageID=5248&moda=5&polo=43&curso=1097&situ=1).
-
-Fonte: [PUC Minas Virtual](https://www.pucminas.br/Pos-Graduacao/IEC/Cursos/Paginas/inteligencia-artificial-e-aprendizado-de-maquina-ead-com-aulas-gravadas.aspx?pageID=5248&moda=5&polo=43&curso=1097&situ=1).
